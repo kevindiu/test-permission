@@ -1,0 +1,9 @@
+# Default owner for everything
+* @kevindiu
+
+# Directory-specific owners
+/abc/ @kevinzy
+/test-a/ @kevinzy
+/test-b/ @kevindiu-kinto
+/test1/ @kevindiu-kinto
+/test3/ @kevinzy @kevindiu-kinto
